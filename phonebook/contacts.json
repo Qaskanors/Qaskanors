@@ -22,5 +22,17 @@
     "phone": "+7 933 123-45-67",
     "email": "a.kozlova@university.edu",
     "category": "Учёба"
+  },
+  {
+    "name": "Иван Петров",
+    "phone": "+7 900 111-22-33",
+    "email": "i.petrov@work.ru",
+    "category": "Работа"
+  },
+  {
+    "name": "Иван Петров",
+    "phone": "+7 900 111-22-33",
+    "email": "i.petrov@work.ru",
+    "category": "Работа"
   }
 ]
