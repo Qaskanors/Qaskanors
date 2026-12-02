@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Иван Петров",
+    "phone": "+7 900 111-22-33",
+    "email": "i.petrov@work.ru",
+    "category": "Работа"
+  },
+  {
+    "name": "Мария Сидорова",
+    "phone": "+7 911 444-55-66",
+    "email": "masha@gmail.com",
+    "category": "Друзья"
+  },
+  {
+    "name": "Олег Иванов",
+    "phone": "+7 922 777-88-99",
+    "email": "",
+    "category": "Семья"
+  },
+  {
+    "name": "Анна Козлова",
+    "phone": "+7 933 123-45-67",
+    "email": "a.kozlova@university.edu",
+    "category": "Учёба"
+  }
+]
