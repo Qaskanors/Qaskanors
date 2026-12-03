@@ -1,0 +1,28 @@
+{
+ "total": 146,
+ "missing_rows": 84,
+ "by_group": {
+  "Семейный аккаунт": 58,
+  "Мужчина": 3,
+  "Женщина": 1
+ },
+ "by_age": {
+  "45–59": 30,
+  "35–44": 21,
+  "60+": 9,
+  "не указана": 2
+ },
+ "phone_missing": 13,
+ "phone_invalid": 1,
+ "gender_fixed": 1,
+ "gender_restored": 0,
+ "gender_undefined": 84,
+ "with_comments": 112,
+ "dup_ids": 32,
+ "by_gender_strict": {
+  "Мужчины": 3,
+  "Женщины": 1,
+  "Семейные аккаунты": 58,
+  "Не определён": 0
+ }
+}
